@@ -718,11 +718,11 @@
 
         <div class="split-grid">
           <div class="split-box">
-            <div class="label">Employee (70%)</div>
+            <div class="label">Employee (60%)</div>
             <div class="amount" style="color:${data.employeeShare > 0 ? 'var(--success)' : 'var(--text-muted)'}">${formatMoney(data.employeeShare)}</div>
           </div>
           <div class="split-box">
-            <div class="label">Company (30%)</div>
+            <div class="label">Company (40%)</div>
             <div class="amount" style="color:${data.companyShare > 0 ? 'var(--accent)' : 'var(--text-muted)'}">${formatMoney(data.companyShare)}</div>
           </div>
         </div>
@@ -778,8 +778,8 @@
               { name: "⚙️ Total Business Cost", value: formatMoney(data.totalCost), inline: true },
               { name: "📈 Net Profit", value: `**${formatMoney(data.netProfit)}**`, inline: true },
               { name: "\u200B", value: "\u200B", inline: true },
-              { name: "💼 Employee Cut (70%)", value: `**${formatMoney(data.employeeShare)}**`, inline: true },
-              { name: "🏢 Company Cut (30%)", value: `**${formatMoney(data.companyShare)}**`, inline: true },
+              { name: "💼 Employee Cut (60%)", value: `**${formatMoney(data.employeeShare)}**`, inline: true },
+              { name: "🏢 Company Cut (40%)", value: `**${formatMoney(data.companyShare)}**`, inline: true },
               { name: "🧰 Materials Checklist", value: matText || "None", inline: false }
             ],
             footer: { text: "Storage Upgrade System" },
